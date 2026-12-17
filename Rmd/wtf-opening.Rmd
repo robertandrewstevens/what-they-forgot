@@ -1,0 +1,117 @@
+---
+title: "What They Forgot to Teach You About R"
+author: "Robert A. Stevens"
+date: "`r Sys.Date()`"
+output: github_document
+---
+
+rstudio::conf 2019
+
+This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. 
+
+To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/
+
+Yes, materials are available: https://jennybc.github.io/wtf-2019-rsc/
+
+- All will be revealed and downloaded
+
+- If we have it, you can have it
+
+- You have my word
+
+## Schedule
+
+Tues Jan 15 & Wed Jan 16, 2019 
+
+- 08:00 - 09:00 am registration/breakfast 
+
+- 09:00 - 10:30 am work session 1 
+
+- 10:30 - 11:00 am break 
+
+- 11:00 - 12:30 pm work session 2 
+
+- 12:30 - 02:00 pm lunch 
+
+- 02:00 - 03:30 pm work session 3 
+
+- 03:30 - 04:00 pm break 
+
+- 04:00 - 05:30 pm work session 4
+
+## Instructors
+
+Jenny Bryan, RStudio (& UBC)  
+    + GitHub: @jennybc  
+    + Twitter: @JennyBryan
+
+Jim Hester, RStudio  
+    + GitHub: @jimhester  
+    + Twitter: @jimhester_ 
+
+## Teaching Assistants
+
+Gabor Csardi, Software Engineer, RStudio  
+    + GitHub: @gaborcsardi  
+    + Twitter: @GaborCsardi
+
+Derrick Kearney, Software Engineer, RStudio  
+    + dskard.github.io  
+    + GitHub: @dskard
+ 
+    
+Grace Lawley, PhD student, OHSU  
+    + GitHub: @gracelawley  
+    + Twitter: @graceolawley
+
+Lionel Henry, Software Engineer, RStudio  
+    + GitHub: @lionel-  
+    + Twitter: @_lionelhenry 
+    
+Jeroen Ooms, Software Developer, rOpenSci  
+    + GitHub: @jeroen  
+    + Twitter: @opencpu 
+
+## Links
+
+https://jennybc.github.io/wtf-2019-rsc/
+
+https://happygitwithr.com/
+
+https://whattheyforgot.org/
+
+## Feedback
+
+Everyone is encouraged to open issues here: 
+
+https://github.com/jennybc/wtf-2019-rsc/issues 
+
+Record glitches, gotchas, good sidebar discussions, etc. to address now or later
+
+## Practice
+
+Go here now: 
+
+https://github.com/jennybc/wtf-2019-rsc/issues 
+
+Go to the Issues
+
+What's your OS? 
+
+Put an emoji on your OS
+
+## What if I'm in over my head?
+
+## What if I could teach this workshop?
+
+## Meet your helpers
+
+## Meet your helpers*
+
+\* your neighbours
+
+## Live chat -- totally optional!
+
+Go here now: 
+
+https://gitter.im/what-they-forgot/wtf-2019-rsc 
